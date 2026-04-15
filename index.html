@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pretamigo | Sistema de Préstamos Pro</title>
+    <meta name="description" content="Gestión profesional de préstamos y cobros con interfaz moderna.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">PRETAMIGO</div>
+        <nav>
+            <ul class="nav-links">
+                <li class="nav-item active" id="btn-dashboard" onclick="app.setView('dashboard')">
+                    <i data-lucide="layout-dashboard"></i> Dashboard
+                </li>
+                <li class="nav-item" id="btn-clients" onclick="app.setView('clients')">
+                    <i data-lucide="users"></i> Clientes
+                </li>
+                <li class="nav-item" id="btn-loans" onclick="app.setView('loans')">
+                    <i data-lucide="banknote"></i> Préstamos
+                </li>
+                <li class="nav-item" id="btn-billing" onclick="app.setView('billing')">
+                    <i data-lucide="receipt"></i> Facturación (Deudores)
+                </li>
+                <li class="nav-item" id="btn-payments" onclick="app.setView('payments')">
+                    <i data-lucide="receipt"></i> Cobros
+                </li>
+                <li class="nav-item" id="btn-settings" onclick="app.setView('settings')">
+                    <i data-lucide="settings"></i> Configuración
+                </li>
+            </ul>
+        </nav>
+        
+        <div style="margin-top: auto; padding: 1rem; background: var(--glass-bg); border-radius: 12px; font-size: 0.75rem; color: var(--text-muted);">
+            <p>Soporte Activo</p>
+            <p style="color: var(--text-main); font-weight: 500;">v1.0.0 Premium</p>
+        </div>
+    </aside>
+
+    <main class="main-content" id="view-container">
+        <!-- Content injected by JS -->
+    </main>
+
+    <!-- Global Modal -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-content" id="modal-content">
+            <!-- Modal content injected by JS -->
+        </div>
+    </div>
+
+    <!-- App Logic -->
+    <script src="app.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
