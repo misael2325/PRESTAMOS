@@ -1,0 +1,11 @@
+# Folder exclusions
+node_modules/
+dist/
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Project files
+*.log
